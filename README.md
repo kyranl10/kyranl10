@@ -3,11 +3,19 @@
 Data Science and Statistics double major at UNC Chapel Hill (B.S. in both, expected May 2028), interested in sports analytics and predictive modeling.
 Looking for a data science or analytics internship for **summer 2027**.
 
-**Tools:** Python (pandas, NumPy, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
+**Tools:** Python (pandas, NumPy, scikit-learn, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
 
-### Projects
+### Research: prediction markets with Tauroi Technologies (Jan 2026 to present)
 
-- **[NBA Game Prediction](https://github.com/kyranl10/STOR538Playoff)** (R): I built the team's data pipeline, which merges 5 NBA datasets into the one dataset our spread, total and rebound models were trained on. I also engineered 50+ pre-game features. The final offensive rebound model used only three predictors, and I designed all three.
+A UNC research project with [Tauroi Technologies](https://tauroi.com), a prediction-market trading firm, as our client. It continues in spring 2027 in DATA 766, a graduate-level course.
+
+- **Spring 2026: [Music Trends Pipeline](https://github.com/kyranl10/music-trends-pipeline)** (Python, GitHub Actions). I built an automated Google Trends collector that ran every 15 minutes, built to handle Google's rate limits. I also built the random-trading baseline that every strategy in our 7-person team had to beat, on Kalshi and Polymarket markets about Spotify artists.
+- **Fall 2026: [MLB Pre-Game Model](https://github.com/kyranl10/mlb-pregame-model)** (Python, scikit-learn). I scraped every MLB game from 2022 to 2026 from the MLB Stats API and engineered leakage-free pitching, bullpen and lineup features. The win model beats the baselines on a 2026 holdout and is well calibrated.
+- **What the research found.** I used this model to test whether pre-game Kalshi baseball markets are mispriced. The market was more accurate than the public-stats model, lineup news was already priced in, and fees ate the profit from market making. The firm's data is private, so only the public-data parts are posted.
+
+### Other projects
+
+- **[NBA Game Prediction](https://github.com/kyranl10/nba-game-prediction)** (R): I built the team's data pipeline, which merges 5 NBA datasets into the one dataset our spread, total and rebound models were trained on. I also engineered 50+ pre-game features. The final offensive rebound model used only three predictors, and I designed all three.
 - **[Jarvis](https://github.com/kyranl10/jarvis)** (Python): a personal data pipeline that runs on GitHub Actions every few minutes. It pulls calendars, weather and sports scores into a daily briefing at no cost.
 - **[LendingClub Loan Analysis](https://github.com/kyranl10/STOR320Project)** (R): team exploratory analysis of 2016–2017 LendingClub loan data.
 
