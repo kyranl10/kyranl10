@@ -15,6 +15,7 @@ A UNC research project with [Tauroi Technologies](https://tauroi.com), a predict
 
 ### Other projects
 
+- **[Charlotte Light Rail and Home Prices](https://github.com/kyranl10/charlotte-light-rail-home-prices)** (R, solo): a spatial analysis of 188k Charlotte home sales. Within 3 miles of Uptown, prices drop about 12.4% per mile farther from a station. Homes near the 2018 extension gained about 7% more than homes farther out, almost all of it before the line opened.
 - **[NBA Game Prediction](https://github.com/kyranl10/nba-game-prediction)** (R): I built the team's data pipeline, which merges 5 NBA datasets into the one dataset our spread, total and rebound models were trained on. I also engineered 50+ pre-game features. The final offensive rebound model used only three predictors, and I designed all three.
 - **[Jarvis](https://github.com/kyranl10/jarvis)** (Python): a personal data pipeline that runs on GitHub Actions every few minutes. It pulls calendars, weather and sports scores into a daily briefing at no cost.
 - **[LendingClub Interest Rate Analysis](https://github.com/kyranl10/lendingclub-interest-rate-analysis)** (R): what sets interest rates on 887k LendingClub loans. I built the per-state regressions, which showed pricing is consistent across the five largest states and loan term adds about 3.9 points.
