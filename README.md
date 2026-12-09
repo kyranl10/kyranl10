@@ -17,6 +17,6 @@ A UNC research project with [Tauroi Technologies](https://tauroi.com), a predict
 
 - **[NBA Game Prediction](https://github.com/kyranl10/nba-game-prediction)** (R): I built the team's data pipeline, which merges 5 NBA datasets into the one dataset our spread, total and rebound models were trained on. I also engineered 50+ pre-game features. The final offensive rebound model used only three predictors, and I designed all three.
 - **[Jarvis](https://github.com/kyranl10/jarvis)** (Python): a personal data pipeline that runs on GitHub Actions every few minutes. It pulls calendars, weather and sports scores into a daily briefing at no cost.
-- **[LendingClub Loan Analysis](https://github.com/kyranl10/STOR320Project)** (R): team exploratory analysis of 2016–2017 LendingClub loan data.
+- **[LendingClub Interest Rate Analysis](https://github.com/kyranl10/lendingclub-interest-rate-analysis)** (R): what sets interest rates on 887k LendingClub loans. I built the per-state regressions, which showed pricing is consistent across the five largest states and loan term adds about 3.9 points.
 
 [LinkedIn](https://www.linkedin.com/in/kyran-lakhia)
