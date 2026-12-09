@@ -1,6 +1,6 @@
 # Kyran Lakhia
 
-Data Science student at UNC Chapel Hill (B.S., expected May 2028), interested in sports analytics and predictive modeling.
+Data Science and Statistics double major at UNC Chapel Hill (B.S. in both, expected May 2028), interested in sports analytics and predictive modeling.
 Looking for a data science or analytics internship for **summer 2027**.
 
 **Tools:** Python (pandas, NumPy, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
