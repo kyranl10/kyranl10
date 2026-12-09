@@ -3,6 +3,8 @@
 Data Science and Statistics double major at UNC Chapel Hill (B.S. in both, expected May 2028), interested in sports analytics and predictive modeling.
 Looking for a data science or analytics internship for **summer 2027**.
 
+**Currently:** Data Analyst Intern at VenueHorn (September 2026 to present), supporting data collection, pipeline maintenance and analytics workflows.
+
 **Tools:** Python (pandas, NumPy, scikit-learn, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
 
 ### Research: prediction markets with Tauroi Technologies (Jan 2026 to present)
