@@ -3,7 +3,7 @@
 Data Science and Statistics double major at UNC Chapel Hill (B.S. in both, expected May 2028), interested in predictive modeling and applied statistics.
 Looking for a data science or analytics internship for **summer 2027**.
 
-**Resume:** [Kyran Lakhia Resume (PDF)](https://github.com/kyranl10/kyranl10/blob/main/Kyran%20Lakhia%20Resume.pdf)
+**Resume:** [Kyran Lakhia Resume (PDF)](https://github.com/kyranl10/kyranl10/blob/main/Kyran_Lakhia_Resume.pdf)
 
 **Tools:** Python (pandas, NumPy, scikit-learn, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
 
@@ -22,4 +22,4 @@ A UNC research project with [Tauroi Technologies](https://tauroi.com), a predict
 - **[Jarvis](https://github.com/kyranl10/jarvis)** (Python): a personal data pipeline that runs on GitHub Actions every few minutes. It pulls calendars, weather and sports scores into a daily briefing at no cost.
 - **[LendingClub Interest Rate Analysis](https://github.com/kyranl10/lendingclub-interest-rate-analysis)** (R): what sets interest rates on 887k LendingClub loans. I built the per-state regressions, which showed pricing is consistent across the five largest states and loan term adds about 3.9 points.
 
-[Resume (PDF)](https://github.com/kyranl10/kyranl10/blob/main/Kyran%20Lakhia%20Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kyran-lakhia)
+[Resume (PDF)](https://github.com/kyranl10/kyranl10/blob/main/Kyran_Lakhia_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kyran-lakhia)
