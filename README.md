@@ -5,7 +5,7 @@ Looking for a data science or analytics internship for **summer 2027**.
 
 **Resume:** [Kyran Lakhia Resume (PDF)](https://github.com/kyranl10/kyranl10/blob/main/Kyran%20Lakhia%20Resume.pdf)
 
-**Tools:** Python (pandas, NumPy, scikit-learn, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions · AI tools (Claude Code, Gemini)
+**Tools:** Python (pandas, NumPy, scikit-learn, matplotlib) · R (tidyverse, ggplot2) · SQL · Tableau · Git and GitHub Actions
 
 ### Research: prediction markets with Tauroi Technologies (Jan 2026 to present)
 
